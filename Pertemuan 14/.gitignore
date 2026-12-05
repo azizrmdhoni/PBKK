@@ -1,0 +1,14 @@
+/.env
+/vendor/
+/writable/**
+!/writable/.htaccess
+!/writable/index.html
+!/writable/cache/
+!/writable/logs/
+!/writable/session/
+!/writable/uploads/
+!/writable/debugbar/
+!/writable/*/.gitkeep
+/public/uploads/*
+!/public/uploads/.htaccess
+**/__pycache__/

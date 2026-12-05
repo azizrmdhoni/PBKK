@@ -1,0 +1,8 @@
+# Keep source and runtime data private when this project is inside XAMPP htdocs.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(?!public(?:/|$)) - [F,L]
+</IfModule>
+<FilesMatch "^\.env(?:\.|$)">
+    Require all denied
+</FilesMatch>

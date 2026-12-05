@@ -1,0 +1,1 @@
+<a class="brand" href="<?= site_url('/') ?>" aria-label="Tiketin, beranda"><span class="brand-mark"><i class="bi bi-ticket-perforated-fill" aria-hidden="true"></i></span><span>tiketin<span class="brand-period">.</span></span></a>
